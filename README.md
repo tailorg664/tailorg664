@@ -6,7 +6,7 @@
 #### My Portfolio Website : https://gt-infinity-dev.vercel.app/
 
 # 💫 About Me:
-Learning MCP integration with 3D platforms<br>Creating AI Agents for workflow management for various applications<br>Open Source Contribution and participation in hackathons<br>Optimize performance and scalability of software applications<br>Worker thread management and health analysis of platforms<br>Leetcode DSA with JAVA and Python and learning new languages like GO
+Learning Kubernetes for open source<br>Creating AI Agents for workflow management for various applications<br>Optimize performance and scalability of software applications<br>>Leetcode DSA with JAVA and Python and learning new languages like GO
 
 
 ## 🌐 Socials:

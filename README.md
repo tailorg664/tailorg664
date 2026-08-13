@@ -9,7 +9,7 @@
 Learning Kubernetes for open source<br>Creating AI Agents for workflow management for various applications<br>Optimize performance and scalability of software applications<br>>Leetcode DSA with JAVA and Python and learning new languages like GO
 
 
-## 🌐 Socials:
+# 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/this.tailorg) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/gaurav-tailor-826556250) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/tailorg664) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@@gauravtailor8951) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:tailorg664@gmail.com) 
 
 # 💻 Tech Stack:
